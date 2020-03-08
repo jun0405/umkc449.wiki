@@ -1,4 +1,4 @@
-# Lab 1 Report
+# Project Increment 2
 [Code](https://github.com/jun0405/umkc449/tree/master/Project/Project)
 
 [Images](https://github.com/jun0405/umkc449/tree/master/Project/Images/Images/Increment2)
