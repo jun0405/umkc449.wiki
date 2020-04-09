@@ -19,3 +19,7 @@ For increment 4, I am using API from restcountries.eu. After a user entered a co
 ![CountrySearch_CHN](https://github.com/jun0405/umkc449/blob/master/Project/Images/Images/increment4/CountrySearch_CHN.PNG)
 # Here is the retrieved info for input `USA`:
 ![CountrySearch_USA](https://github.com/jun0405/umkc449/blob/master/Project/Images/Images/increment4/CountrySearch_USA.PNG)
+# JUnit result
+Here is the JUnit results for API layers
+
+![JUnit](https://github.com/jun0405/umkc449/blob/master/Project/Images/Images/increment4/JUnit.PNG)
