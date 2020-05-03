@@ -19,5 +19,5 @@ For increment 6, I am using API from rel.ink. After a user entered an URL for a 
 # Here is the start screen of the application:
 ![UrlShortenerHome](https://github.com/jun0405/umkc449/blob/master/Project/Images/Images/increment6/UrlShortenerHome.PNG)
 
-Here is the retrieved info:
+# Here is the retrieved info:
 ![UrlShortenerConvert_1](https://github.com/jun0405/umkc449/blob/master/Project/Images/Images/increment6/UrlShortenerConvert_1.PNG)
